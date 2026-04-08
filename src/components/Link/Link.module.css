@@ -1,0 +1,9 @@
+.link {
+    text-decoration: none;
+    color: var(--preto);
+}
+
+.link:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
